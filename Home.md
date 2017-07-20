@@ -8,8 +8,7 @@ It uses RBM (Reproducible Build Manager) to build bit-wise identical packages by
 # 2. Dependent projects.  
 **jondobrowser-build** project depends on 5 other jondobrowser-projects.  
 In order to build a new version of JonDoBrowser, the following 5 repositories should be updated respectively.  
-For updating these repositories, visit their respective "Patching ..." wiki pages.  
-## jondobrowser-torbrowser  
+For patching these repositories, visit their respective "Patching ..." wiki pages.  
 [jondobrowser-torbrowser](https://github.com/jondos/jondobrowser-torbrowser/wiki) is a patched Firefox ESR.  
 [jondobrowser-torupdates](https://github.com/jondos/jondobrowser-torupdates/wiki) is used to build update packages based on various versions.  
 [jondobrowser-torbutton](https://github.com/jondos/jondobrowser-torbutton/wiki) is a modified version of Torbutton. It controls Tor.  
