@@ -10,15 +10,15 @@ For more information on project structure, please refer to this [wiki page](http
 **jondobrowser-build** project depends on 5 other jondobrowser-prefixed projects.  
 In order to build a new version of JonDoBrowser, you need to do 2 things.  
 ## * First of all, match the versions of 5 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
-Go to **tor-browser-build** project's `projects` directory and compare its 5 components' config with **jondobrowser-build** project's counter-parts.  
-## torbrowser -> jondobrowser-torbrowser  
+Go to **tor-browser-build** project's `projects` directory and compare the following components' config with **jondobrowser-build** project's counter-parts.  
+### torbrowser -> jondobrowser-torbrowser  
 [`firefox`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/firefox/config)  
 [`firefox`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/firefox/config)  
-## torbutton -> jondobrowser-torbutton, jondobrowser-jondobutton  
+### torbutton -> jondobrowser-torbutton, jondobrowser-jondobutton  
 [`torbutton`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/torbutton/config)  
 [`jondobrowser-torbutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/torbutton/config)  
 [`jondobrowser-jondobutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/jondobutton/config)  
-## tbb-windows-installer -> jondobrowser-tbb-windows-installer  
+### tbb-windows-installer -> jondobrowser-tbb-windows-installer  
 [`tbb-windows-installer`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tbb-windows-installer/config)  
 [`jondobrowser-tbb-windows-installer`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tbb-windows-installer/config)  
   
