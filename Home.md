@@ -8,8 +8,8 @@ For more information on project structure, please refer to this [wiki page](http
 
 # 2. Dependent projects.  
 **jondobrowser-build** project depends on 5 other jondobrowser-prefixed projects.  
-In order to build a new version of JonDoBrowser, you need to do 2 things.
-First of all, match the versions of 5 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
+In order to build a new version of JonDoBrowser, you need to do 2 things.  
+## * First of all, match the versions of 5 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
 Go to **tor-browser-build** project's `projects` directory and compare its 5 components' config with **jondobrowser-build** project's counter-parts.  
 ## torbrowser -> jondobrowser-torbrowser  
 [`firefox`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/firefox/config)  
@@ -24,7 +24,7 @@ Go to **tor-browser-build** project's `projects` directory and compare its 5 com
   
 If some of the above versions don't match, first change them in config files, and then you will need to go through the patching steps described below for those projects.
 
-Next, the following 5 repositories should be updated to their respective versions.  
+## * Next, the following 5 repositories should be updated to their respective versions.  
 For patching these repositories, visit their respective "Patching ..." wiki pages.  
 [jondobrowser-torbrowser](https://github.com/jondos/jondobrowser-torbrowser/wiki) is a patched Firefox ESR.  
 [jondobrowser-torupdates](https://github.com/jondos/jondobrowser-torupdates/wiki) is used to build update packages based on various versions.  
