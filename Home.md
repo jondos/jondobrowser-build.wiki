@@ -47,7 +47,7 @@ This tag contains build scripts for JonDoBrowser-7.5a1. It is configured to use 
 **`jondobrowser-torbutton`** : 1.9.7.4-jondo  
 **`jondobrowser-jondobutton`** : 1.9.7.4-jondo  
 **`jondobrowser-tbb-windows-installer`** : v0.3.1-jondo  
-For update service, it should use the following version of torupdates.  
+For update service, it should use the following version of `jondobrowser-torupdates`.  
 **`jondobrowser-torupdates`** : jondobrowser-7.5a1  
   
 ## Building alpha packages  
