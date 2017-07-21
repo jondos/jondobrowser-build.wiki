@@ -44,9 +44,9 @@ git checkout jondobrowser-7.5a1
 ```
 This tag contains build scripts for JonDoBrowser-7.5a1. It is configured to use specific versions of the following 5 dependent projects.  
 **`jondobrowser-torbrowser`** : jondobrowser-52.2.0esr-7.5-1-build2  
-**`jondobrowser-torbutton`** : 1.9.7.4-jondo
-**`jondobrowser-jondobutton`** : 1.9.7.4-jondo
-**`jondobrowser-tbb-windows-installer`** : v0.3.1-jondo
+**`jondobrowser-torbutton`** : 1.9.7.4-jondo  
+**`jondobrowser-jondobutton`** : 1.9.7.4-jondo  
+**`jondobrowser-tbb-windows-installer`** : v0.3.1-jondo  
 For update service, it should use the following version of torupdates.  
 **`jondobrowser-torupdates`** : jondobrowser-7.5a1  
   
