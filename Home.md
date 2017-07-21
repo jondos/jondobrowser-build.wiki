@@ -7,8 +7,23 @@ It uses RBM (Reproducible Build Manager) to build bit-wise identical packages by
 For more information on project structure, please refer to this [wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-jondobrowser-build-works).  
 
 # 2. Dependent projects.  
-**jondobrowser-build** project depends on 5 other jondobrowser-projects.  
-In order to build a new version of JonDoBrowser, the following 5 repositories should be updated respectively.  
+**jondobrowser-build** project depends on 5 other jondobrowser-prefixed projects.  
+In order to build a new version of JonDoBrowser, you need to do 2 things.
+First of all, match the versions of 5 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
+Go to **tor-browser-build** project's `projects` directory and compare its 5 components' config with **jondobrowser-build** project's counter-parts.  
+## torbrowser -> jondobrowser-torbrowser  
+[`firefox`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/firefox/config)  
+[`firefox`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/firefox/config)  
+## torbutton -> jondobrowser-torbutton, jondobrowser-jondobutton  
+[`torbutton`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/torbutton/config)  
+[`jondobrowser-torbutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/torbutton/config)  
+[`jondobrowser-jondobutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/jondobutton/config)  
+## tbb-windows-installer -> jondobrowser-tbb-windows-installer  
+[`tbb-windows-installer`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tbb-windows-installer/config)  
+[`jondobrowser-tbb-windows-installer`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tbb-windows-installer/config)  
+## If some of the above versions don't match, first change them in config files, and then you will need to go through the patching steps described below for those projects.
+
+Next, the following 5 repositories should be updated to their respective versions.  
 For patching these repositories, visit their respective "Patching ..." wiki pages.  
 [jondobrowser-torbrowser](https://github.com/jondos/jondobrowser-torbrowser/wiki) is a patched Firefox ESR.  
 [jondobrowser-torupdates](https://github.com/jondos/jondobrowser-torupdates/wiki) is used to build update packages based on various versions.  
@@ -20,7 +35,20 @@ For patching these repositories, visit their respective "Patching ..." wiki page
 Please refer to [README.md](https://github.com/jondos/jondobrowser-build) for more information.  
 
 # 4. Usage  
-Just clone this repository to local storage and run the following command.
+Just clone this repository to local storage and run the following command.  
+## Specifying which version to build
+If you want to build JonDoBrowser-7.5a1, first check out build scripts for that version.  
+```bash
+git checkout jondobrowser-7.5a1
+```
+This tag contains build scripts for JonDoBrowser-7.5a1. It is configured to use specific versions of the following 5 dependent projects.  
+**`jondobrowser-torbrowser`** : jondobrowser-52.2.0esr-7.5-1-build2  
+**`jondobrowser-torbutton`** : 1.9.7.4-jondo
+**`jondobrowser-jondobutton`** : 1.9.7.4-jondo
+**`jondobrowser-tbb-windows-installer`** : v0.3.1-jondo
+For update service, it should use the following version of torupdates.  
+**`jondobrowser-torupdates`** : jondobrowser-7.5a1  
+  
 ## Building alpha packages  
 ```bash
 make alpha
