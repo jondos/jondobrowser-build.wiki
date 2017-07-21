@@ -4,6 +4,7 @@ Welcome to the jondobrowser-build wiki!
 **jondobrowser-build** is used to build JonDoBrowser for all operating systems.  
 It is based on [tor-browser-build](https://gitweb.torproject.org/builders/tor-browser-build) project.  
 It uses RBM (Reproducible Build Manager) to build bit-wise identical packages by checking out the specified release versions of dependent projects and checking their signatures against the provided keyrings.  
+For more information on project structure, please refer to this [wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-jondobrowser-build-works).  
 
 # 2. Dependent projects.  
 **jondobrowser-build** project depends on 5 other jondobrowser-projects.  
