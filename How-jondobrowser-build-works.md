@@ -8,24 +8,24 @@ Each directory corresponds to 1 specific project that JonDoBrowser depends on.
 Each directory contains at least `config` and `build`.
 * `config` file often contains project's name, version, repository URL, which commit/tag to use, which key to use for source verification, dependency list.  
 * `build` file is used to build/pack the project so that it can be used inside a container.  
-### `projects\tor-browser`  
+### `projects/tor-browser`  
 This is the main project.  
-#### `projects\tor-browser\config`  
+#### `projects/tor-browser/config`  
 `input_files` shows the dependency list of JonDoBrowser. It has firefox, JonDo, jondobutton, torbutton, tor-launcher, etc.  
 Here, each `project` means that the directory with that name in `projects` directory should be used.  
 Each `filename` means there is a file/directory with that name in this project directory, and there is no need to build it, just copying and pasting is enough.  
 You can see the difference between `jondobrowser-build` and `tor-browser-build` by comparing these files.  
 [`config in jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tor-browser/config)  
 [`config in tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tor-browser/config)  
-#### `projects\tor-browser\build`  
+#### `projects/tor-browser/build`  
 This is the main script that builds JonDoBrowser.  
 After all dependent projects are successfully compiled, this script is called to pack them up and make installer bundles with different language packs.  
 This file has some significant differences compared to its counter-part in tor-browser-build.  
 [`build in jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tor-browser/build)  
 [`build in tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tor-browser/build)  
-### `projects\torbutton`  
+### `projects/torbutton`  
 This is another example of simple component in JonDoBrowser.  
-#### `projects\torbutton\config`
+#### `projects/torbutton/config`
 * `git_url` is the project's repository location. It currently points to [`jondobrowser-torbutton`](https://github.com/jondos/jondobrowser-torbutton/), which is a modified version of torbutton.  
 * `version` indicates torbutton version that will be included in the JonDoBrowser distribution files. Currently it is 1.9.7.4.  
 * `git_hash` indicates which commit/tag to checkout in project's repository when building torbutton.  
@@ -49,15 +49,15 @@ Currently it is kaitian.gpg.
 So when you develop torbutton/jondobutton, **another thing to keep in mind** is that you should sign your tag with your private key.  
 If you don't do this, JonDoBrowser build will exit with signature verification error.  
 For more information on signing, please refer to [this wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-to-tag-and-sign-a-commit).  
-### `projects\jondobutton`  
-Same as `projects\torbutton`.  
+### `projects/jondobutton`  
+Same as `projects/torbutton`.  
 Their only difference is their project name, repository location and source codes.  
 It uses [`jondobrowser-jondobutton`](https://github.com/jondos/jondobrowser-jondobutton), which is a modified version of torbutton.  
-### `projects\firefox`  
+### `projects/firefox`  
 Please note that this project uses [`jondobrowser-torbrowser`](https://github.com/jondos/jondobrowser-torbrowser), which is a modified version of torbrowser.  
 Currently it uses tagname `jondobrowser-52.2.0esr-7.5-1-build2`.  
 Its keyring is also kaitian.gpg.  
-### `projects\tbb-windows-installer`
+### `projects/tbb-windows-installer`
 This project uses [`jondobrowser-tbb-windows-installer`](https://github.com/jondos/jondobrowser-tbb-windows-installer), which is used to make JonDoBrowser Windows Installers.  
   
 ## 2. `keyring` directory  
