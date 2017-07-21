@@ -1,5 +1,5 @@
-# 1. Directory structure  
-## `projects` directory  
+# Directory structure  
+## 1. `projects` directory  
 JonDoBrowser contains a number of other components, for example, JonDo, Tor, https-everywhere, etc.  
 In order to successfully build JonDoBrowser, RBM (Reproducible Build Manager) is used to build each component one by one and pack them up in one package.  
 * `projects` directory contains all the necessary configuration for JonDoBrowser projects and its component projects.  
@@ -60,13 +60,13 @@ Its keyring is also kaitian.gpg.
 ### `projects\tbb-windows-installer`
 This project uses [`jondobrowser-tbb-windows-installer`](https://github.com/jondos/jondobrowser-tbb-windows-installer), which is used to make JonDoBrowser Windows Installers.  
   
-## `keyring` directory  
+## 2. `keyring` directory  
 Keyring files are contained in this directory.  
 These files contains torbrowser developers' public keys.  
 These keys are used to verify the origin of torbrowsersource code.  
 There is kaitian.gpg, which is used to check the origin of jondobrowser, jondobutton, torbutton, tbb-windows-installer source code.
   
-## `rbm.conf` file
+## 3. `rbm.conf` file
 If you want to add/delete a language pack, you can do so by including/removing an item in `locales` section in this file.  
 Currently it only contains `de`.  
 `en-US` is the default.  
