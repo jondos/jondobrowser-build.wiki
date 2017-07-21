@@ -1,5 +1,5 @@
 Let's take `jondobrowser-torbutton` as an example.  
-Its `master` branch is used as the original `torbutton`'s development.  
+Its `master` branch is used for the original `torbutton`'s development.  
 When a new release of `torbutton` becomes available, we pull the change from [`upstream master`]  (https://gitweb.torproject.org/torbutton.git/) and merge it to `master`.  
 We don't want any conflict between the original `torbutton` and our modified `jondobrowser-torbutton`.  
 So we don't work on `master` branch, we rather work on a new branch for every release of `torbutton`.  
