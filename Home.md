@@ -21,7 +21,8 @@ Go to **tor-browser-build** project's `projects` directory and compare its 5 com
 ## tbb-windows-installer -> jondobrowser-tbb-windows-installer  
 [`tbb-windows-installer`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tbb-windows-installer/config)  
 [`jondobrowser-tbb-windows-installer`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tbb-windows-installer/config)  
-## If some of the above versions don't match, first change them in config files, and then you will need to go through the patching steps described below for those projects.
+  
+If some of the above versions don't match, first change them in config files, and then you will need to go through the patching steps described below for those projects.
 
 Next, the following 5 repositories should be updated to their respective versions.  
 For patching these repositories, visit their respective "Patching ..." wiki pages.  
