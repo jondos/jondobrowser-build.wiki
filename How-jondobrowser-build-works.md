@@ -67,6 +67,7 @@ These keys are used to verify the origin of torbrowsersource code.
 There is kaitian.gpg, which is used to check the origin of jondobrowser, jondobutton, torbutton, tbb-windows-installer source code.
   
 ## 3. `rbm.conf` file
+This file contains JonDoBrowser version. Currently it is 7.5a1.1.  
 If you want to add/delete a language pack, you can do so by including/removing an item in `locales` section in this file.  
 Currently it only contains `de`.  
 `en-US` is the default.  
