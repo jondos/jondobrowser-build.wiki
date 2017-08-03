@@ -27,16 +27,16 @@ This file has some significant differences compared to its counter-part in tor-b
 This is another example of simple component in JonDoBrowser.  
 #### `projects/torbutton/config`
 * `git_url` is the project's repository location. It currently points to [`jondobrowser-torbutton`](https://github.com/jondos/jondobrowser-torbutton/), which is a modified version of torbutton.  
-* `version` indicates torbutton version that will be included in the JonDoBrowser distribution files. Currently it is 1.9.7.4.  
+* `version` indicates torbutton version that will be included in the JonDoBrowser distribution files. Currently it is 1.9.7.4jondo2.  
 * `git_hash` indicates which commit/tag to checkout in project's repository when building torbutton.  
 There can be numerous branches, commits, tags and releases in a given repository.  
 Some commit can lead to successful build, but some cannot.  
 There maybe some unsuccessful, experimental commits after the last successful one.  
 RBM is **NOT CONFIGURED to use the last commit**, rather it is configured to use specific commit/tag among those numerous commits/tags.  
 This is `git_hash` field in `config` file.  
-Currently it is `1.9.7.4-jondo`.  
-So when you develop torbutton/jondobutton, **one thing to keep in mind** is that you should give your commit this tagname `1.9.7.4-jondo` for it to be used in JonDoBrowser build.  
-For example, if `git_hash` field is `2.3.4.5-jondo`, your last successful commit should have the same tagname.  
+Currently it is `1.9.7.4jondo2`.  
+So when you develop torbutton/jondobutton, **one thing to keep in mind** is that you should give your commit this tagname `1.9.7.4jondo2` for it to be used in JonDoBrowser build.  
+For example, if `git_hash` field is `2.3.4.5jondo2`, your last successful commit should have the same tagname.  
 Then it will be automatically used by JonDoBrowser build. Otherwise, it won't be used.  
 For more information on tagging, please refer to [this wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-to-tag-and-sign-a-commit).  
 * `gpg_keyring` is the public keyring file that is used to verify the origin of the source code.  
