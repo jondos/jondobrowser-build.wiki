@@ -38,17 +38,19 @@ Please refer to [README.md](https://github.com/jondos/jondobrowser-build) for mo
 # 4. Usage  
 Just clone this repository to local storage and run the following command.  
 ## Specifying which version to build
-If you want to build JonDoBrowser-7.5a1, first check out build scripts for that version.  
+If you want to build JonDoBrowser-7.5a1.1, first check out build scripts for that version.  
 ```bash
-git checkout jondobrowser-7.5a1
+git checkout jondobrowser-7.5a1.1
 ```
-This tag contains build scripts for JonDoBrowser-7.5a1. It is configured to use specific versions of the following 5 dependent projects.  
+This tag contains build scripts for JonDoBrowser-7.5a1.1. It is configured to use specific versions of the following 7 dependent projects.  
 **`jondobrowser-torbrowser`** : jondobrowser-52.2.0esr-7.5-1-build2  
-**`jondobrowser-torbutton`** : 1.9.7.4-jondo  
-**`jondobrowser-jondobutton`** : 1.9.7.4-jondo  
+**`jondobrowser-torbutton`** : 1.9.7.4jondo1  
+**`jondobrowser-jondobutton`** : 1.9.7.4jondo1  
+**`jondobrowser-jondolauncher`** : 0.2.10.5-jondo
+**`jondobrowser-jondoswitcher`** : 0.1.3-jondo
 **`jondobrowser-tbb-windows-installer`** : v0.3.1-jondo  
 For update service, it should use the following version of `jondobrowser-torupdates`.  
-**`jondobrowser-torupdates`** : jondobrowser-7.5a1  
+**`jondobrowser-torupdates`** : jondobrowser-7.5a1.1  
   
 ## Building alpha packages  
 ```bash
@@ -71,7 +73,7 @@ Update the repository to latest version.
 ```bash
 git pull
 ```
-Copy JonDoBrowser packages to `/var/www/torupdates/htdocs/jondobrowser/7.5a1`. (Version may change.)  
+Copy JonDoBrowser packages to `/var/www/torupdates/htdocs/jondobrowser/7.5a1.1`. (Version may change.)  
 Update server response.  
 ```bash
 ./update_responses
