@@ -20,9 +20,9 @@ First, get the last commit hash with
 and copy the commit hash for later use.  
 Let's suppose it's 1e8fbf656b9213e0bfd77949e1677577c71d3edb.  
 Next, tag the last commit with  
-`git tag -a 1.9.7.5-jondo 1e8fbf656b9213e0bfd77949e1677577c71d3edb`  
+`git tag -a 1.9.7.5jondo1 1e8fbf656b9213e0bfd77949e1677577c71d3edb`  
 If the tag already exist, we will need to provide `-f` to force overwrite it.  
-`git tag -a 1.9.7.5-jondo 1e8fbf656b9213e0bfd77949e1677577c71d3edb -f`  
+`git tag -a 1.9.7.5jondo1 1e8fbf656b9213e0bfd77949e1677577c71d3edb -f`  
 Note that we added `jondo` suffix to the version number. This is to differentiate this tag with the original `torbutton`'s tag.  
 Please stick to this tagnaming convention, otherwise it won't be recognized by JonDoBrowser build.  
 ## 3. Signing a tag.  
@@ -45,19 +45,27 @@ We need public key hash, in this case it's `E3FFAD80`.
 We can set local git repository to use a specific key with  
 `git config --local user.signingkey E3FFAD80`  
 After setting local sigining key, you can use this key to sign your tag.  
-`git tag -s 1.9.7.5-jondo -m "updated some stuff" -f`  
+`git tag -s 1.9.7.5jondo1 -m "updated some stuff" -f`  
 `-f` is only needed if the tag is already signed.  
 Now you can verify it's signature with  
-`git tag -v 1.9.7.5-jondo`  
-## 4. Push to remote
+`git tag -v 1.9.7.5jondo1`  
+## 4. Tagging and Signing at the same time  
+You can put a tag to a commit and sign it at the same time.  
+`git tag -s 1.9.7.5jondo1` -m "updated some stuff" -f`  
+This will put a tag 1.9.7.5jondo1 to the last commit and sign it at the same time.  
+`-f` is used when this tag already exists.  
+## 5. Push to remote
 You can push your changes to remote by  
 `git push`  
 You can also push your tags to remote by  
 `git push --tags`  
-If the remote already has a tag 1.9.7.5-jondo, this will fail.  
+If the remote already has a tag 1.9.7.51jondo1, this will fail.  
 You will need to delete the remote tag first, and resubmit it.  
-`git push --delete origin 1.9.7.5-jondo`  
+`git push --delete origin 1.9.7.5jondo1`  
 `git push --tags`  
+Or you can push the tags forcefully.  
+`git push --tags -f`  
+This will force update the remote tags.  
   
 That's it.
 Now your changes can be used in JonDoBrowser build.
