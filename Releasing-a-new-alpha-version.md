@@ -6,7 +6,7 @@ We now take the following steps to release 7.5a1.2.
 ## Update versions of dependent repositories.  
 7.5a1.2 contains updated versions (1.9.7.4jondo2) of `jondobutton` and `torbutton`.  
 ### Go to these repositories and check if the new updated version is tagged.  
-In this case, the tagname should be `1.9.7.4jondo2-jondo`.  
+In this case, the tagname should be `1.9.7.4jondo2`.  
 ### Update `config` files.  
 Go to `jondobrowser-build/projects/jondobutton/config` and update `version` to `1.9.7.4jondo2`.  
 Go to `jondobrowser-build/projects/torbutton/config` and update `version` to `1.9.7.4jondo2`.  
