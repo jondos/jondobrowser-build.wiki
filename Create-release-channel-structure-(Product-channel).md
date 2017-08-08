@@ -14,9 +14,9 @@ Please make sure to use the correct version name when creating a new branch.
 In convention, we make `product` branch out of `alpha` branch when all reported bugs are fixed and hence we do not add `a` in version part when naming the new `product` branch.  
   
 ### Update version information
-JonDoBrowser **alpha** versioning conventions are [Torbrowser major version number].[Torbrowser minor version number][Torbrowser build type][Torbrowser build number].[JonDoBrowser Update number].  
+JonDoBrowser **alpha** versioning conventions are **[Torbrowser major version number].[Torbrowser minor version number][Torbrowser build type][Torbrowser build number].[JonDoBrowser Update number]**.  
 E.g., JonDoBrowser 7.5a1.1 is first release version based on Torbrowser 7.5a1.  
-JonDoBrowser **product** versioning conventions are [Torbrowser major version number].[Torbrowser minor version number].[Torbrowser build number].[JonDoBrowser Update number].  
+JonDoBrowser **product** versioning conventions are **[Torbrowser major version number].[Torbrowser minor version number].[Torbrowser build number].[JonDoBrowser Update number]**.  
 Current **alpha** version is 7.5a1.2.  
 So, for **product** version, we will write 7.5.1.2 into `torbrowser_version` subsection in `rbm.conf`.  
   
