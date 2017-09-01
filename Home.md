@@ -30,8 +30,8 @@ For patching these repositories, visit their respective "Patching ..." wiki page
 [jondobrowser-torupdates](https://github.com/jondos/jondobrowser-torupdates/wiki) is used to build update packages based on various versions.  
 [jondobrowser-torbutton](https://github.com/jondos/jondobrowser-torbutton/wiki) is a modified version of Torbutton. It controls Tor.  
 [jondobrowser-jondobutton](https://github.com/jondos/jondobrowser-torbutton/wiki) is a modified version of Torbutton. It controls JonDo.  
-[jondobrowser-tbb-windows-installer](https://github.com/jondos/jondobrowser-tbb-windows-installer/wiki) is used to build JonDoBrowser Windows installer packages that includes JRE installation.
-[jondobrowser-misc](https://github.com/jondos/jondobrowser-misc/wiki) contains helper scripts that are not necessary for the build, but make maintenance and updates easier. The repository is private, as it contains intellectual property.
+[jondobrowser-tbb-windows-installer](https://github.com/jondos/jondobrowser-tbb-windows-installer/wiki) is used to build JonDoBrowser Windows installer packages that includes JRE installation. 
+[jondobrowser-misc](https://github.com/jondos/jondobrowser-misc) contains helper scripts that are not necessary for the build, but make maintenance and updates easier. The repository is private, as it contains intellectual property.
 
 
 # 3. Dependencies  
