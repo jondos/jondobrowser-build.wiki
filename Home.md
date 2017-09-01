@@ -1,6 +1,17 @@
 Welcome to the jondobrowser-build wiki!
 
 # 1. About this project  
+
+**JonDoBrowser** is a browser package that aims to bring the **Tor Browser** security features to all Internet users, regardless if they use an anonymization, VPN, proxy system or not. The main changes to the Tor Browser are:
+
+* JDB introduces a proxy switching button. In its default implementation, you can use it to safely switch between JonDo, Tor an "no proxy". This function can be enhanced to support any arbitrary anonymization, proxy or VPN system and client.
+
+* If a network client supports specific security enhancements (like changing the IP address, or special communication protocol changes), they are included in the brower or - preferably - the add-ons for that special client.
+
+* We use a white labeling for the browser. For that purpose, the name of the browser, the welcome page and the about page texts and links are changed.
+
+The changes to Tor Browser are kept as minimal as possible, in order to not make the browsers distinguishable from one another.
+
 **jondobrowser-build** is used to build JonDoBrowser for all operating systems.  
 It is based on [tor-browser-build](https://gitweb.torproject.org/builders/tor-browser-build) project.  
 It uses RBM (Reproducible Build Manager) to build bit-wise identical packages by checking out the specified release versions of dependent projects and checking their signatures against the provided keyrings.  
