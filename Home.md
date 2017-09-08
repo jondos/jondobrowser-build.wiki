@@ -1,6 +1,8 @@
 Welcome to the jondobrowser-build wiki!
 
-Website: https://jondobrowser.jondos.de
+[Website](https://jondobrowser.jondos.de)
+[Current release](https://jondobrowser.jondos.de/releases/current/)
+
 
 # 1. About this project  
 
