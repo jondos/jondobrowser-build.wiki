@@ -53,6 +53,13 @@ For patching these repositories, visit their respective "Patching ..." wiki page
 
 # 3. Dependencies  
 Please refer to [README.md](https://github.com/jondos/jondobrowser-build) for more information.  
+## Note: When building jondobrowser yourself, please keep in mind that this project depends on latest runc.  
+`sudo apt-get install runc` currently installs runc 1.0.0-rc2-dev.(As of October 2017)  
+You need runc 1.0.0-rc4-dev or later version to build jondobrowser.  
+### How to install latest runc from source.  
+Install go1.9.  
+Download latest runc from [here](https://github.com/opencontainers/runc/releases).  
+Follow the [instructions](https://github.com/opencontainers/runc/blob/master/README.md) to build and install runc.  
 
 # 4. Usage  
 Just clone this repository to local storage and run the following command.  
