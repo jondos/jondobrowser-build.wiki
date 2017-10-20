@@ -30,9 +30,10 @@ Go to **tor-browser-build** project's `projects` directory and compare the follo
 ### torbrowser -> jondobrowser-torbrowser  
 [`firefox`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/firefox/config)  
 [`firefox`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/firefox/config)  
-### torbutton -> jondobrowser-torbutton, jondobrowser-jondobutton  
+### torbutton -> jondobrowser-torbutton
 [`torbutton`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/torbutton/config)  
 [`jondobrowser-torbutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/torbutton/config)  
+### jondobutton -> jondobrowser-jondobutton  
 [`jondobrowser-jondobutton`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/jondobutton/config)  
 ### tbb-windows-installer -> jondobrowser-tbb-windows-installer  
 [`tbb-windows-installer`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tbb-windows-installer/config)  
