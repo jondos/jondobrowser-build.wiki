@@ -23,9 +23,9 @@ It uses RBM (Reproducible Build Manager) to build bit-wise identical packages by
 For more information on project structure, please refer to this [wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-jondobrowser-build-works).  
 
 # 2. Dependent projects.  
-**jondobrowser-build** project depends on 5 other jondobrowser-prefixed projects.  
+**jondobrowser-build** project depends on 6 other jondobrowser-prefixed projects.  
 In order to build a new version of JonDoBrowser, you need to do 2 things.  
-## * First of all, match the versions of 5 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
+## * First of all, match the versions of 6 components in **jondobrowser-build** to their counter-parts in **tor-browser-build**.  
 Go to **tor-browser-build** project's `projects` directory and compare the following components' config with **jondobrowser-build** project's counter-parts.  
 ### torbrowser -> jondobrowser-torbrowser  
 [`firefox`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/firefox/config)  
@@ -37,6 +37,8 @@ Go to **tor-browser-build** project's `projects` directory and compare the follo
 ### tbb-windows-installer -> jondobrowser-tbb-windows-installer  
 [`tbb-windows-installer`'s config in `tor-browser-build`](https://gitweb.torproject.org/builders/tor-browser-build.git/tree/projects/tbb-windows-installer/config)  
 [`jondobrowser-tbb-windows-installer`'s config in `jondobrowser-build`](https://github.com/jondos/jondobrowser-build/blob/jondobrowser-7.5/projects/tbb-windows-installer/config)  
+### jondoswitcher -> jondobrowser-jondoswitcher  
+### jondolauncher -> jondobrowser-jondolauncher
   
 If some of the above versions don't match, first change them in config files, and then you will need to go through the patching steps described below for those projects.
 
@@ -64,7 +66,8 @@ Follow the [instructions](https://github.com/opencontainers/runc/blob/master/REA
 # 4. Usage  
 Just clone this repository to local storage and run the following command.  
 ## Specifying which version to build
-If you want to build JonDoBrowser-7.5a1.1, first check out build scripts for that version.  
+You can check out available versions from [here](https://github.com/jondos/jondobrowser-build/releases).  
+If you want to build JonDoBrowser-7.5a1.1 (alpha version), first check out build scripts for that version.  
 ```bash
 git checkout jondobrowser-7.5a1.1
 ```
@@ -82,11 +85,11 @@ For update service, it should use the following version of `jondobrowser-torupda
 ```bash
 make alpha
 ```
-## Building release packages
+## Building product packages
 ```bash
-make release
+make product
 ```
-This will build alpha/release packages for all OS in alpha/unsigned/$version/ or release/unsigned/$version directory.  
+This will build alpha/product packages for all OS in alpha/unsigned/$version/ or product/unsigned/$version directory.  
 
 # 5. How to use update service.  
 If **jondobrowser-torupdates** is already cloned in `/var/www/`, you can skip this part.  
@@ -100,11 +103,11 @@ Update the repository to latest version.
 git pull
 ```
 Copy JonDoBrowser packages to `/var/www/torupdates/htdocs/jondobrowser/7.5a1.1`. (Version may change.)  
-Update server response.  
-```bash
-./update_responses
-```
 Generate incremental update packages.  
 ```bash
 ./gen_incrementals
+```
+Update server response.  
+```bash
+./update_responses
 ```
