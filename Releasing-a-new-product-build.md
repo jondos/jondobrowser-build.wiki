@@ -12,15 +12,14 @@ Create new directory, $Version, in /var/www/torupdates/htdocs/releases/
 e.g. /var/www/torupdates/htdocs/releases/7.5.9.11  
 Copy packages to this directory.  
 
-## Sign packages
-# Sign packages  
+## Sign packages 
 Mac OSX packages and Windows installer files for JDB should be signed with JDB certificate.  
 All files on download server should be signed with gpg as well.  
-This can be found in this (wiki page)[https://github.com/jondos/jondobrowser-misc/tree/master/codesign-jondo].  
+This can be found in this [wiki page](https://github.com/jondos/jondobrowser-misc/tree/master/codesign-jondo).  
 
 ## Update download server configuration
 Edit /var/www/torupdates/config.yml.  
-The following lines shows server configuration for product version 7.5.5.54.  
+The following lines show server configuration for product version 7.5.5.54.  
 ```
 channels:
     ...
@@ -45,12 +44,14 @@ versions:
         incremental_from:
           - 7.5.5.54
 ```
+Please note that 7.5.9.11 is based on different Firefox build.  
 
 ## Generate incremental update files
 When JDB is built, .mar files are also generated.  
-These .mar files are relatively large and only used when JDB needs to be updated from scratch.  
+These .mar files are relatively large and are only used when JDB needs to be updated from scratch.  
 Normally JDB is updated incrementally, meaning that only small part of JDB will be downloaded and replaced.  
 For this reason, we make incremental update files.  
+`incremental_from` subsection in the above `config.yml` contains which versions of previous JDB should be incrementally updated.  
 Navigate to /var/www/torupdates/ and run the following command.  
 ```
 ./generate_incrementals
@@ -72,9 +73,17 @@ Navigate to /var/www/torupdates/ and rund the following command to update these 
 ```
 ### Update RecommendedVersion information
 When JDB is started, it checks its version is among the current JDB version list.  
-This version list is contained in https://jondobrowser.jondos.de/blog/RecommendedVersions
+This version list is contained in https://jondobrowser.jondos.de/blog/RecommendedVersions  
 This should be manually updated in /var/www/torupdates/htdocs/blog/RecommendedVersions
 ### Update changelog
 When JDB prompts for an update, it shows an option for the user to check out what features are available for update.  
 Currently, there are 2 release channels, one for alpha and one for product.  
 Specific changelog files can be found in /var/www/torupdate/htdocs/jondobrowser-released/
+
+## Update `current` directory
+/var/www/torupdates/htdocs/releases/current/ contains symlinks to the latest product packages.  
+Navigate to /var/www/torupdates/ and run the following command to update these links.  
+```
+./create_release_links --from-version [new_version] --to-directory current --basedir /var/www/torupdates/htdocs/releases
+```
+```
