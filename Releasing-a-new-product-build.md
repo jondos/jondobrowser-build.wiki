@@ -79,6 +79,7 @@ This should be manually updated in /var/www/torupdates/htdocs/blog/RecommendedVe
 When JDB prompts for an update, it shows an option for the user to check out what features are available for update.  
 Currently, there are 2 release channels, one for alpha and one for product.  
 Specific changelog files can be found in /var/www/torupdate/htdocs/jondobrowser-released/
+
 The URL is:
 https://jondobrowser.jondos.de/blog/jondobrowser-released/product/
 
